@@ -1,3 +1,0 @@
-# NJA
-
-Percobaan Bro
